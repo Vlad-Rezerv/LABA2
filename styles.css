@@ -1,0 +1,31 @@
+/* Кнопка */
+.jumping-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    position: relative;
+    animation: jump 1s infinite;
+}
+
+.float-img {
+    float: left;
+    margin: 0 15px 10px 0;
+    width: 150px; 
+}
+
+ @keyframes jump {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(40px);
+    }
+}

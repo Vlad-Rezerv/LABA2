@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 2</title>
+  <link rel="stylesheet" href="styles.css">
+    <!-- Внутрішній стиль через тег <style> -->
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                line-height: 1.6;
+            }
+    
+            h1 {
+                color: darkblue;
+                text-align: center;
+            }
+    
+            /* Селектори класів */
+            .highlight {
+                background-color: yellow;
+                font-weight: bold;
+            }
+    
+            /* Селектори ідентифікаторів */
+            #fixed-element {
+                position: fixed;
+                top: 10px;
+                right: 10px;
+                background-color: lightgray;
+                padding: 10px;
+                border: 1px solid black;
+            }
+    
+            /* Селектори класів для списку */
+            .nav-menu {
+                width: 200px;
+                background-color: #f4f4f4;
+                border: 1px solid #ccc;
+            }
+
+            .nav-menu li:first-child {
+                background-color: rgb(60, 187, 60);
+            }
+    
+            .nav-menu li {
+                list-style: none;
+                padding: 10px;
+            }
+    
+            .nav-menu li a {
+                text-decoration: none;
+                color: black;
+                display: block;
+            }
+    
+            .nav-menu li a:hover {
+                background-color: #565454;
+                color: white;
+            }
+    
+            .nav-menu .active {
+                background-color: green;
+                color: white;
+            }
+    
+            /* CSS для "плаваючих" елементів */
+            .float-img {
+                float: left;
+                margin: 10px;
+            }
+    
+            .content {
+                overflow: hidden; /* Щоб обтікання не ламало структуру */
+            }
+
+            
+        </style>
+        
+        <!-- Підключення зовнішнього CSS -->
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Лабораторна робота №2</h1>
+            <nav class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About</a></li>
+            </nav>
+        </header>
+    
+        <!-- Основний контент -->
+        <section>
+            <h2>Опис і форматування</h2>
+            <p>
+                Це приклад використання семантичного тега <span class="highlight">section</span> для структурування контенту.
+                Додано заголовки, текстові блоки та стилі, щоб продемонструвати можливості CSS.
+            </p>
+        </section>
+    
+        <section>
+            <h2>Обтікання текстом</h2>
+            <div class="content">
+                <img src="./1.png" alt="Зображення" class="float-img">
+
+                <p>
+                    Зображення обтікається текстом за допомогою стилів. 
+                    Це дозволяє зробити макет більш гнучким і зручним для читання. 
+                    Семантичні теги покращують SEO та доступність вашого вебсайту.
+                </p>
+            </div>
+        </section>
+
+        <button class="jumping-button">Jump!</button>
+
+
+</body>
+</html>
